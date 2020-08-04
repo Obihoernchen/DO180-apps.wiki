@@ -1,0 +1,43 @@
+### Search
+```
+sudo podman search rhel
+```
+
+### Pull
+```
+sudo podman pull rhel
+```
+
+### Show images
+```
+sudo podman images
+```
+
+### Run
+```
+sudo podman run ubi7/ubi:7.7 echo "Hello!"
+```
+
+### Inspect
+```
+[student@workstation ~]$ sudo podman run -d rhscl/httpd-24-rhel7:2.4-36.8
+ff4ec6d74e9b2a7b55c49f138e56f8bc46fe2a09c23093664fea7febc3dfa1b2
+[student@workstation ~]$ sudo podman inspect -l \
+> -f "{{.NetworkSettings.IPAddress}}" 
+10.88.0.68
+```
+
+## Latest container
+```
+-l
+```
+
+### Interactive
+```
+sudo podman run -it ubi7/ubi:7.7 /bin/bash
+```
+
+### Env vars
+```
+[student@workstation ~]$ sudo podman run -e GREET=Hello -e NAME=RedHat \
+```
