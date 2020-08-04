@@ -24,10 +24,8 @@ sudo podman ps
 
 ### Run in background + inspect
 ```
-[student@workstation ~]$ sudo podman run -d rhscl/httpd-24-rhel7:2.4-36.8
-ff4ec6d74e9b2a7b55c49f138e56f8bc46fe2a09c23093664fea7febc3dfa1b2
-[student@workstation ~]$ sudo podman inspect -l \
-> -f "{{.NetworkSettings.IPAddress}}" 
+sudo podman run -d rhscl/httpd-24-rhel7:2.4-36.8
+sudo podman inspect -l -f "{{.NetworkSettings.IPAddress}}"
 10.88.0.68
 ```
 
@@ -53,7 +51,7 @@ sudo podman exec -it <name> /bin/bash
 
 ### Env vars
 ```
-[student@workstation ~]$ sudo podman run -e GREET=Hello -e NAME=RedHat \
+sudo podman run -e GREET=Hello -e NAME=RedHat ...
 ```
 
 ### Port forwarding
@@ -68,7 +66,7 @@ Check forwarded ports
 ```
 sudo podman port <name>
 ```
-_Do not specify a host port to use a random port._
+_Do not specify a host port to use a random port_
 
 ### Control states
 Stop
