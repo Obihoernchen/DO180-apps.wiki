@@ -78,3 +78,8 @@ Remove
 ```
 sudo podman rm <name> # or -a for all
 ```
+
+### Logs
+```
+sudo podman logs <name>
+```
