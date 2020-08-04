@@ -17,6 +17,10 @@ sudo podman images
 ```
 sudo podman run ubi7/ubi:7.7 echo "Hello!"
 ```
+Show running
+```
+sudo podman ps
+```
 
 ### Inspect
 ```
