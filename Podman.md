@@ -61,7 +61,7 @@ sudo podman exec -it <name> /bin/bash
 -p 8080:80
 ```
 
-### Stop/Kill
+### Control states
 Stop
 ```
 sudo podman stop <name>
@@ -69,4 +69,12 @@ sudo podman stop <name>
 Kill
 ```
 sudo podman kill <name>
+```
+Restart
+```
+sudo podman restart <name>
+```
+Remove
+```
+sudo podman rm <name> # or -a for all
 ```
