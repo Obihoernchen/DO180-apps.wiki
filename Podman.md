@@ -83,3 +83,15 @@ sudo podman rm <name> # or -a for all
 ```
 sudo podman logs <name>
 ```
+
+### Persistent storage
+```bash
+sudo mkdir -pv /var/local/mysql
+# SeLinux context needs to be container_file_t
+sudo semanage fcontext -a -t container_file_t '/var/local/mysql(/.*)?'
+sudo restorecon -R /var/local/mysql
+# ownership needs to match container user
+sudo chown -Rv 27:27 /var/local/mysql
+
+sudo podman run --name persist-db -d -v /var/local/mysql:/var/lib/mysql/data -e MYSQL_USER=user1 -e MYSQL_PASSWORD=mypa55 -e MYSQL_DATABASE=items -e MYSQL_ROOT_PASSWORD=r00tpa55 rhscl/mysql-57-rhel7
+```
