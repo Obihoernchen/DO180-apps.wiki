@@ -22,7 +22,7 @@ Show running
 sudo podman ps
 ```
 
-### Inspect
+### Run in background + inspect
 ```
 [student@workstation ~]$ sudo podman run -d rhscl/httpd-24-rhel7:2.4-36.8
 ff4ec6d74e9b2a7b55c49f138e56f8bc46fe2a09c23093664fea7febc3dfa1b2
