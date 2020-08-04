@@ -55,3 +55,8 @@ sudo podman exec -it <name> /bin/bash
 ```
 [student@workstation ~]$ sudo podman run -e GREET=Hello -e NAME=RedHat \
 ```
+
+### Port forwarding
+```
+-p 8080:80
+```
