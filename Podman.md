@@ -68,6 +68,7 @@ Check forwarded ports
 ```
 sudo podman port <name>
 ```
+_Do not specify a host port to use a random port._
 
 ### Control states
 Stop
