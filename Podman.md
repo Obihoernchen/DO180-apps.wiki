@@ -60,6 +60,14 @@ sudo podman exec -it <name> /bin/bash
 ```
 -p 8080:80
 ```
+Limit to localhost:
+```
+-p 127.0.0.1:8080:80
+```
+Check forwarded ports
+```
+sudo podman port <name>
+```
 
 ### Control states
 Stop
