@@ -37,6 +37,11 @@ ff4ec6d74e9b2a7b55c49f138e56f8bc46fe2a09c23093664fea7febc3dfa1b2
 sudo podman run -it ubi7/ubi:7.7 /bin/bash
 ```
 
+To running container
+```
+sudo podman exec -it <name> /bin/bash
+```
+
 ### Env vars
 ```
 [student@workstation ~]$ sudo podman run -e GREET=Hello -e NAME=RedHat \
