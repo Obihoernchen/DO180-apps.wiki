@@ -60,3 +60,13 @@ sudo podman exec -it <name> /bin/bash
 ```
 -p 8080:80
 ```
+
+### Stop/Kill
+Stop
+```
+sudo podman stop <name>
+```
+Kill
+```
+sudo podman kill <name>
+```
