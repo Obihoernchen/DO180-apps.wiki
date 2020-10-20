@@ -126,6 +126,12 @@ sudo podman save -o mysql.tar registry.access.redhat.com/rhscl/mysql-57-rhel7:5.
 sudo podman load -i mysql.tar
 # Delete image
 sudo podman rmi <image>
+```
+
+#### Tagging etc.
+```
 # Modifying images (not recommended)
-sudo podman commit <container> <image>
+sudo podman commit -a "Max Mustermann" <container> do180/mynginx:v1.0-SNAPSHOT
+# Delete tag
+sudo podman rmi do180/mynginx:v1.0-SNAPSHOT
 ```
