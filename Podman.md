@@ -102,3 +102,15 @@ sudo chown -Rv 27:27 /var/local/mysql
 
 sudo podman run --name persist-db -d -v /var/local/mysql:/var/lib/mysql/data -e MYSQL_USER=user1 -e MYSQL_PASSWORD=mypa55 -e MYSQL_DATABASE=items -e MYSQL_ROOT_PASSWORD=r00tpa55 rhscl/mysql-57-rhel7
 ```
+
+### Registry
+Defined in `/etc/containers/registries.conf`  
+Default port 5000
+
+```conf
+[registries.search]
+registries = ["registry.access.redhat.com", "quay.io"]
+
+[registries.insecure]
+registries = ['localhost:5000']
+```
