@@ -124,4 +124,6 @@ sudo podman save -o mysql.tar registry.access.redhat.com/rhscl/mysql-57-rhel7:5.
 sudo podman load -i mysql.tar
 # Delete image
 sudo podman rmi <image>
+# Modifying images (not recommended)
+sudo podman commit <container> <image>
 ```
