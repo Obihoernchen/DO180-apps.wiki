@@ -114,6 +114,7 @@ registries = ["registry.access.redhat.com", "quay.io"]
 [registries.insecure]
 registries = ['localhost:5000']
 ```
+Login to registries via `sudo podman login <registry>`
 
 ### Managing images
 
