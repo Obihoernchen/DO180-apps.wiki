@@ -132,6 +132,8 @@ sudo podman rmi <image>
 ```
 # Modifying images (not recommended)
 sudo podman commit -a "Max Mustermann" <container> do180/mynginx:v1.0-SNAPSHOT
+# Add more tags
+sudo podman tag <container> do180/do180-custom-httpd:v1.0
 # Delete tag
 sudo podman rmi do180/mynginx:v1.0-SNAPSHOT
 ```
