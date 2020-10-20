@@ -114,3 +114,14 @@ registries = ["registry.access.redhat.com", "quay.io"]
 [registries.insecure]
 registries = ['localhost:5000']
 ```
+
+### Managing images
+
+```
+# Save image
+sudo podman save -o mysql.tar registry.access.redhat.com/rhscl/mysql-57-rhel7:5.7
+# Load image
+sudo podman load -i mysql.tar
+# Delete image
+sudo podman rmi <image>
+```
