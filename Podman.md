@@ -2,6 +2,7 @@
 ```
 sudo podman search rhel
 ```
+Add `-f os-official=true` to search for official images only.
 
 ### Pull
 ```
