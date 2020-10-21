@@ -18,4 +18,10 @@ CMD ["-D", "FOREGROUND"]
 - You may overwrite `CMD` in the `podman run` command. Just add the parameters at the end.
 - `ADD` and `COPY` copy files to container with `root` ownership. Use `RUN` to change permissions afterwards.
   - `ADD` is able to download files from URLs and automatically decompresses `.tar` files automatically
-- Each instruction creates a new image layer. Try to keep the number of layers as low as possible: Use `&&` to combine commands
+- Each instruction creates a new image layer. Try to keep the number of layers as low as possible: Use `&&` to combine commands. Ex:
+
+```dockerfile
+RUN yum --disablerepo=* --enablerepo="rhel-7-server-rpms" && \
+    yum update -y && \
+    yum install -y httpd
+```
