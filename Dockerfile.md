@@ -27,6 +27,6 @@ RUN yum --disablerepo=* --enablerepo="rhel-7-server-rpms" && \
 ```
 
 Build container with:
-```
+```shell
 podman build -t NAME:TAG DIR
 ```
