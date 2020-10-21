@@ -25,3 +25,8 @@ RUN yum --disablerepo=* --enablerepo="rhel-7-server-rpms" && \
     yum update -y && \
     yum install -y httpd
 ```
+
+Build container with:
+```
+podman build -t NAME:TAG DIR
+```
