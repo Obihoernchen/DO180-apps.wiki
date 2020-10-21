@@ -14,3 +14,5 @@ USER apache
 ENTRYPOINT ["/usr/sbin/httpd"]
 CMD ["-D", "FOREGROUND"]
 ```
+
+You may overwrite `CMD` in the `podman run` command. Just add the parameters at the end.
