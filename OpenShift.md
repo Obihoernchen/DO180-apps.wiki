@@ -30,7 +30,6 @@ oc get <resource_type(s)>
 oc get all
 ```
 _Note: Use `-o=wide` for more details_
-_Note: Use `-w` to watch live progress_
 
 Detailed overview
 ```
@@ -72,4 +71,12 @@ oc expose service mysql-openshift
 Forward port
 ```
 oc port-forward mysql-openshift-1-glqrp 3306:3306
+```
+
+### Monitor deploy progress
+
+```
+oc get pods -w
+oc logs -f bc/php-helloworld
+oc logs -f dc/php-helloworld
 ```
