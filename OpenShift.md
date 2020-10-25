@@ -29,10 +29,12 @@ _Note: You may use `-l app=myapp1` to filter based on a specific label._
 
 High level overview
 ```
+oc status
 oc get
 oc get <resource_type(s)>
 oc get all
 ```
+_Note: Use `-o=wide` for more details_
 
 Detailed overview
 ```
