@@ -16,4 +16,4 @@ Create App from Docker Hub image mysql:
 ```bash
 oc new-app mysql --as-deployment-config MYSQL_USER=user MYSQL_PASSWORD=pass MYSQL_DATABASE=testdb -l db=mysql
 ```
-Note: `--as-deployment-config` is not needed. It is just use in this course for backwards compatibility with older OpenShift versions.
+_Note: `--as-deployment-config` is not needed. It is just use in this course for backwards compatibility with older OpenShift versions._
