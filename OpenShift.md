@@ -78,6 +78,11 @@ Forward port
 oc port-forward mysql-openshift-1-glqrp 3306:3306
 ```
 
+### Force new build process
+```
+oc start-build php-helloworld
+```
+
 ### Monitor deploy progress
 
 ```
