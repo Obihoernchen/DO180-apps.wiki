@@ -25,10 +25,12 @@ _Note: `--as-deployment-config` is not needed. It is just use in this course for
 
 ### Manage resources
 
+_Note: You may use `-l app=myapp1` to filter based on a specific label._
+
 High level overview
 ```
 oc get
-oc get <resource_type>
+oc get <resource_type(s)>
 oc get all
 ```
 
