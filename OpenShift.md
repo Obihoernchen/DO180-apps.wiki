@@ -24,8 +24,40 @@ oc new-app https://github.com/openshift/ruby-hello-world --name=ruby-hello --as-
 _Note: `--as-deployment-config` is not needed. It is just use in this course for backwards compatibility with older OpenShift versions._
 
 ### Manage resources
+
+High level overview
 ```
 oc get
 oc get <resource_type>
 oc get all
+```
+
+Detailed overview
+```
+oc describe <resource_type> <resource_name>
+```
+
+Export
+```
+oc get <resource_type> <resource_name> -o yaml
+```
+
+Import
+```
+oc create -f file.yaml
+```
+
+Edit
+```
+oc edit
+```
+
+Delete
+```
+oc delete <resource_type> <resource_name>
+```
+
+Exec commands inside container
+```
+oc exec <container_id> <options> <command>
 ```
