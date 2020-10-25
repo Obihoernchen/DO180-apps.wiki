@@ -7,11 +7,6 @@
 `oc login <url>`
 
 
-Forward port:
-```
-oc port-forward mysql-openshift-1-glqrp 3306:3306
-```
-
 ### Create Application
 ```bash
 # from Docker Hub mysql image
@@ -64,4 +59,16 @@ oc delete <resource_type> <resource_name>
 Exec commands inside container
 ```
 oc exec <container_id> <options> <command>
+```
+
+### External access
+
+Expose service
+```
+oc expose service mysql-openshift
+```
+
+Forward port
+```
+oc port-forward mysql-openshift-1-glqrp 3306:3306
 ```
