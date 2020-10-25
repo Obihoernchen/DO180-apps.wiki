@@ -13,8 +13,8 @@
 oc new-app mysql MYSQL_USER=user MYSQL_PASSWORD=pass MYSQL_DATABASE=testdb -l db=mysql --as-deployment-config
 # from private repository
 oc new-app --docker-image=myregistry.com/mycompany/myapp --name=myapp --as-deployment-config
-# from source via S2I process [<image_stream>:<tag>~<app_source_code>]
-oc new-app ruby:2.0~https://github.com/openshift/ruby-hello-world --name=ruby-hello --as-deployment-config
+# from source via S2I process [<image_stream>:<tag>~<app_source_code>#<branch>]
+oc new-app ruby:2.0~https://github.com/openshift/ruby-hello-world#dev --name=ruby-hello --as-deployment-config
 ```
 _Note: `--as-deployment-config` is not needed. It is just use in this course for backwards compatibility with older OpenShift versions._
 
