@@ -30,6 +30,7 @@ oc get <resource_type(s)>
 oc get all
 ```
 _Note: Use `-o=wide` for more details_
+_Note: Use `-w` to watch live progress_
 
 Detailed overview
 ```
