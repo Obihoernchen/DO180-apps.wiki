@@ -84,4 +84,5 @@ oc port-forward mysql-openshift-1-glqrp 3306:3306
 oc get pods -w
 oc logs -f bc/php-helloworld
 oc logs -f dc/php-helloworld
+oc logs php-helloworld-2-build -f
 ```
