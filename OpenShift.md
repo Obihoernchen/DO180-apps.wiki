@@ -18,6 +18,11 @@ oc new-app https://github.com/openshift/ruby-hello-world --name=ruby-hello --as-
 ```
 _Note: `--as-deployment-config` is not needed. It is just use in this course for backwards compatibility with older OpenShift versions._
 
+#### Get default image streams
+```
+oc get is -n openshift
+```
+
 ### Manage resources
 
 _Note: You may use `-l app=myapp1` to filter based on a specific label._
