@@ -156,3 +156,4 @@ systemctl --user start container-web
 loginctl enable-linger
 systemctl --user enable container-web
 ```
+_Note: You may also create the files in `/etc/systemd/system/` without `loginctl enable-linger`._
