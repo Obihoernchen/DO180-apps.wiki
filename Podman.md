@@ -137,3 +137,22 @@ sudo podman tag <container> do180/do180-custom-httpd:v1.0
 # Delete tag
 sudo podman rmi do180/mynginx:v1.0-SNAPSHOT
 ```
+
+### Podman + SystemD
+```bash
+# create dedicated user
+useradd webcontainer
+passwd webcontainer
+su webcontainer
+mkdir -p ~/.config/containers/ ~/www
+
+# create container
+podman run -d --name web -v /home/user/webcontainer/www:/var/www:Z registry.redhat.io/rhel8/httpd-24:1-105
+# create service, start service
+podman generate systemd --name web --new
+systemctl --user start container-web
+
+# start user created systemd units on machine start
+loginctl enable-linger
+systemctl --user enable container-web
+```
