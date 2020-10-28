@@ -6,6 +6,19 @@
 
 `oc login <url>`
 
+### Environment variable config
+
+You may save some variables to a file to source it later on. Ex: `/usr/local/etc/ocp4.config`
+
+```bash
+RHT_OCP4_MASTER_API=https://api.my.domain.com:6443
+RHT_OCP4_WILDCARD_DOMAIN=apps.my.domain.com
+RHT_OCP4_NEXUS_SERVER=nexus-common.my.domain.com
+RHT_OCP4_DEV_USER=********
+RHT_OCP4_DEV_PASSWORD=********
+RHT_OCP4_GITHUB_USER=********
+RHT_OCP4_QUAY_USER=********
+```
 
 ### Create Application
 ```bash
