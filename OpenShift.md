@@ -104,3 +104,9 @@ oc logs -f bc/php-helloworld
 oc logs -f dc/php-helloworld
 oc logs php-helloworld-2-build -f
 ```
+
+### Templates
+
+```
+oc get templates -n openshift
+```
