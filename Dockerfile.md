@@ -25,7 +25,7 @@ CMD ["-D", "FOREGROUND"]
 ```dockerfile
 RUN yum --disablerepo=* --enablerepo="rhel-7-server-rpms" && \
     yum update -y && \
-    yum install -y httpd
+    yum install -y --setopt=tsflags=nodocs httpd
 ```
 
 Build container with:
