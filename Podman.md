@@ -163,3 +163,5 @@ _Note: You may also create a system service in `/etc/systemd/system/` without `l
 ```bash
 sudo podman build -t do180/mysql-57-rhel7 .
 ```
+
+_Note: You may want to use `--layers=false` to not cache intermediate images during the build process (Default is true)._
