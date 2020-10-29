@@ -11,6 +11,7 @@ ENV LogLevel "info"
 ADD http://someserver.com/filename.pdf /var/www/html
 COPY ./src/ /var/www/html/
 USER apache
+WORKDIR ${HOME}
 ENTRYPOINT ["/usr/sbin/httpd"]
 CMD ["-D", "FOREGROUND"]
 ```
