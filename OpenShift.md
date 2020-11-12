@@ -120,4 +120,6 @@ oc create -f todo-template.yaml -n openshift
 Show parameters etc. of a template
 ```
 oc describe template mysql-persistent -n openshift
+# alternative
+oc process --parameters mysql-persistent -n openshift
 ```
