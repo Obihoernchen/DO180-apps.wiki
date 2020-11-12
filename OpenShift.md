@@ -116,3 +116,8 @@ Publish template from yaml
 ```
 oc create -f todo-template.yaml -n openshift
 ```
+
+Show parameters etc. of a template
+```
+oc describe template mysql-persistent -n openshift
+```
