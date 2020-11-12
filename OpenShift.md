@@ -107,6 +107,12 @@ oc logs php-helloworld-2-build -f
 
 ### Templates
 
+List templates
 ```
 oc get templates -n openshift
+```
+
+Publish template from yaml
+```
+oc create -f todo-template.yaml -n openshift
 ```
