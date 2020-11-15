@@ -138,6 +138,11 @@ sudo podman tag <container> do180/do180-custom-httpd:v1.0
 sudo podman rmi do180/mynginx:v1.0-SNAPSHOT
 ```
 
+### Push images
+```
+sudo podman push quay.io/$USER/$REPO
+```
+
 ### Podman + SystemD
 ```bash
 # create dedicated user
