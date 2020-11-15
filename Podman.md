@@ -143,6 +143,8 @@ sudo podman rmi do180/mynginx:v1.0-SNAPSHOT
 sudo podman push quay.io/$USER/$REPO
 ```
 
+Note: To pull images you might need to make your quay repository public.
+
 ### Podman + SystemD
 ```bash
 # create dedicated user
