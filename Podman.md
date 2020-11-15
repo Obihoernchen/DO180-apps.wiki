@@ -139,7 +139,16 @@ sudo podman rmi do180/mynginx:v1.0-SNAPSHOT
 ```
 
 ### Push images
+
+First of all build you image locally and create a tag with your quay.io repo
 ```
+sudo podman build -t $REPO .
+suod podman tag $REPO quay.io/$USER/$REPO
+```
+
+Then login and push the image to the actual quay.io repo.
+```
+sudo podman login quay.io -u $USER
 sudo podman push quay.io/$USER/$REPO
 ```
 
