@@ -152,7 +152,7 @@ sudo podman login quay.io -u $USER
 sudo podman push quay.io/$USER/$REPO
 ```
 
-Note: To pull images you might need to make your quay repository public.
+**Note: To pull images you might need to make your quay repository public.**
 
 ### Podman + SystemD
 ```bash
