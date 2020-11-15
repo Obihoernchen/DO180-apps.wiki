@@ -123,3 +123,8 @@ oc describe template mysql-persistent -n openshift
 # alternative
 oc process --parameters mysql-persistent -n openshift
 ```
+
+Replace variables in template with actual values and create resources
+```
+oc process -f template.json -p VAR1=${VAR1} | oc create -f -
+```
